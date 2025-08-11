@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(250, 201, 3);
+    padding: 0;
+    margin: 0;
+}
+
+#cardbody{
+       height: 500px;
+       width: 400px;
+       background-color: white;
+       border: 2px,  black ,solid ;
+       border-radius: 15px;
+       margin-left: 450px;
+       margin-top: 200px;
+       margin-bottom: 200px;
+}
+#realimage{
+    height: 200px;
+    width: 359px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-color: white;
+    border-radius: 15px;
+}
+#Learning{
+    background-color: rgb(241, 194, 3);
+    width: 80px;
+    height: 25px;
+    padding-top: 5px;
+    padding-left: 10px;
+    border-color: white;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+#publisherspara1{
+   margin-left: 20px;
+   font-style: normal;
+   text-shadow: 40px;
+   font-size: 15px;
+   font-weight: 900;
+}
+#headingone{
+    margin-left: 20px;
+    font-weight: 2000;
+    text-shadow: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#publisherspara2{
+    margin-left: 20px;
+    margin-right: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#image{
+    height: 40px;
+    width: 40px;
+    border-color: white;
+    border-radius: 50px;
+    margin-left: 20px;
+}
+#publisherspara3{
+    display: inline-block;
+    font-weight: 700;
+    font-size: 15px;
+    margin-left: 10px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+#mainimage{
+    height: 100px;
+    display: inline-block;
+}
